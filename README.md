@@ -1,17 +1,12 @@
 <h1 align="center">Hi there, I'm Shan Lin Maung 👋</h1>
-<h3 align="center">Cloud Infrastructure Engineer | SRE & DevOps Enthusiast | System Engineer</h3>
+<h3 align="center">Cloud Infrastructure Engineer | SRE & DevOps Enthusiast | System Administrator</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-  <a href="https://www.credly.com/users/YOUR_CREDLY_USERNAME/badges"><img src="https://img.shields.io/badge/-Credly-FF6B00?style=for-the-badge&logo=Credly&logoColor=white"/></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
+  <a href="www.linkedin.com/in/shan-lin-maung-b743a91b0"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
+  <a href="https://www.credly.com/users/shan-lin-maung.bb02a5b8"><img src="https://img.shields.io/badge/-Credly-FF6B00?style=for-the-badge&logo=Credly&logoColor=white"/></a>
+  <a href="mailto:shanlinmaung.ndwc@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
 </p>
 
-<!-- Fixed Stats and Languages Cards using high-availability parameters -->
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kelvinshan&show_icons=true&theme=radium&hide_border=true&cache_seconds=86400" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kelvinshan&layout=compact&theme=radium&hide_border=true&cache_seconds=86400" alt="Top Languages" />
-</p>
 
 ### 👨‍💻 About Me
 
@@ -87,9 +82,12 @@ With 3 years of experience in technical roles navigating the intersection of inf
 * **Internal Business Tools:** Developing a personal financial tracker and study planner web application using AI-assisted platforms.
 
 <br/>
-
+<!-- Alternative Stats Card -->
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kelvinshan&theme=radium&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9" alt="GitHub Streak" />
-  <br>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kelvinshan&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kelvinshan&theme=github_dark" alt="Top Languages" />
+</p>
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=kelvinshan&style=flat-square&color=58A6FF" alt="Visitor Count" />
 </p>
+
